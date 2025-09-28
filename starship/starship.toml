@@ -1,0 +1,28 @@
+format = '''
+$username$os$hostname$directory$git_branch$git_commit$git_state$git_metrics$git_status$fill$package$status$cmd_duration
+$character
+'''
+
+[os]
+disabled = false
+[os.symbols]
+Macos = " "
+
+[directory]
+truncate_to_repo = false
+truncation_length = 3
+truncation_symbol = '…/'
+
+[fill]
+symbol = '·'
+
+[status]
+format = '[\[$symbol$status\]]($style)'
+map_symbol = true
+disabled = false
+
+[git_commit]
+# format = '[$hash$tag]($style) '
+commit_hash_length = 7
+tag_symbol = '🔖 '
+
