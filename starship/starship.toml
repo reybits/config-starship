@@ -27,4 +27,4 @@ commit_hash_length = 7
 tag_symbol = '🔖 '
 
 [cmd_duration]
-format = 'took [$duration]($style)'
+format = 'took [$duration]($style) '
